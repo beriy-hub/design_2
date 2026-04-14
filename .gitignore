@@ -1,0 +1,33 @@
+# 注释
+# -------------- 系统/编辑器 --------------
+.DS_Store       # macOS
+Thumbs.db       # Windows
+.idea/          # JetBrains IDE
+.vscode/        # VS Code
+*.swp           # Vim 临时文件
+
+# -------------- 依赖目录 --------------
+node_modules/
+vendor/
+.venv/
+__pycache__/
+*.pyc
+
+# -------------- 构建产物 --------------
+dist/
+build/
+out/
+*.exe
+*.dll
+
+# -------------- 日志/临时 --------------
+*.log
+logs/
+temp/
+tmp/
+
+# -------------- 敏感文件 --------------
+.env
+.env.local
+secret.txt
+config.json
