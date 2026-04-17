@@ -111,7 +111,7 @@ class Composer:
 
 
 def _mux_video_audio(video_path: Path, audio_path: Path, out_path: Path) -> None:
-    """将视频与音频混流为带音轨的 mp4（-shortest 以视频时长为准）。"""
+    """将视频与音频混流为带音轨的 mp4，必要时冻结末帧以覆盖完整旁白。"""
     ffmpeg = os.getenv("FFMPEG_CMD") or "ffmpeg"
     cmd = [
         ffmpeg,
@@ -120,8 +120,19 @@ def _mux_video_audio(video_path: Path, audio_path: Path, out_path: Path) -> None
         str(video_path.resolve()),
         "-i",
         str(audio_path.resolve()),
+        "-filter_complex",
+        # 若音频长于视频，克隆最后一帧补足画面，避免旁白被截断。
+        "[0:v]tpad=stop_mode=clone:stop_duration=600[v]",
+        "-map",
+        "[v]",
+        "-map",
+        "1:a",
         "-c:v",
-        "copy",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-pix_fmt",
+        "yuv420p",
         "-c:a",
         "aac",
         "-shortest",

@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/2112956310_842568313_223132457.mp4'
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/3525257106_2589004727_2914384750.mp4'
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/3525257106_1147420844_504459837.mp4'
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/3525257106_2835269111_1320252979.mp4'
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/3525257106_671419512_2294520711.mp4'
+file 'file:D:/A/ai_teaching_video_generator/outputs/run_20260416_144843/media/videos/manim_script/720p15/partial_movie_files/Scene1/3525257106_2844360058_2015358454.mp4'
